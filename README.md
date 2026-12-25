@@ -15,6 +15,29 @@ Access through:
 
 ---
 
+## 🧹 Before and After Cleaning
+
+To start, we will have to choose a single brand to analyze, because the raw data mixes 93 brand IDs with different products, countries and currencies that cannot be compared directly. We chose a food & drink brand in the US market because it:
+
+- advertises on Google, Meta and TikTok, so we can compare several channels
+- has complete daily data for two full years (2022 and 2023)
+- uses one currency, US dollars (USD)
+- is not affected by the repeated brand IDs found in the raw data
+
+We only use the US rows and leave out the "All Territories" rows, because they are the combined total of every country and would count the same sales twice. This brings the data from 132,759 rows down to 730, where each row is one day.
+
+| | Raw data | Clean data |
+|---|---|---|
+| **Rows** | 132,759 | 730 |
+| **Columns** | 50 | 47 |
+| **Brands** | 93 brand IDs | 1 food & drink brand |
+| **Territories** | 19, including "All Territories" | US only |
+| **Currencies** | 14 | USD only |
+| **Period** | July 2019 – June 2024 | January 2022 – December 2023 |
+| **One row is** | One brand, in one territory, on one day | One day |
+
+---
+
 ## 🖼️ Preview
 
 
