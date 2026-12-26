@@ -1,5 +1,8 @@
 # Analyzing-Multi-Channel-Ad-Performance
-An end-to-end digital marketing analytics project analyzing Google, Meta,and TikTok ads data from a US food &amp; drink e-commerce brand (2022-2023) 
+An end-to-end digital marketing analytics project analyzing Google, Meta,and TikTok ads data from a US food &amp; drink e-commerce brand (2022-2023)
+
+Sheets link: 
+https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457GIU/edit?usp=sharing
 
 ---
 ## 📌 Business Overview
@@ -38,13 +41,19 @@ We only use the US rows and leave out the "All Territories" rows, because they a
 
 ---
 
-## 🖼️ Preview
+## 🖼️ Dashboard Preview
 
 Dashboard Design Before Inputting the Data: 
 
 <img width="856" height="656" alt="image" src="https://github.com/user-attachments/assets/a13db140-77d4-4513-8f4c-a222226c19a4" />
 
 
+Final Dashboard:
+
+<img width="1098" height="597" alt="image" src="https://github.com/user-attachments/assets/ef23db1b-b7b3-49ba-aeac-497d13187f65" />
+
+Access through:
+https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457GIU/edit?usp=sharing
 
 ---
 
