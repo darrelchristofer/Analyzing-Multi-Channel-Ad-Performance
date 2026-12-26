@@ -7,7 +7,6 @@ https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457
 ---
 ## 📌 Business Overview
 
-## 📌 Business Overview
 A US food & drink e-commerce brand spent $7.3 million on Google, Meta and TikTok ads in 2022 and 2023. We compare the two years to answer three questions:
 
 1. Did sales grow because the ads got better?
@@ -55,6 +54,7 @@ Dashboard Design Before Inputting the Data:
 <img width="856" height="656" alt="image" src="https://github.com/user-attachments/assets/a13db140-77d4-4513-8f4c-a222226c19a4" />
 
 
+
 Final Dashboard:
 
 <img width="1098" height="597" alt="image" src="https://github.com/user-attachments/assets/ef23db1b-b7b3-49ba-aeac-497d13187f65" />
@@ -99,7 +99,6 @@ https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457
 - Product costs are not in the data, so we cannot calculate profit.
 - Performance Max started on 10 February 2022 and Instagram on 17 May 2022, so their 2022 totals do not cover a full year.
 - Instagram impressions jumped from 16 to 31 March 2023 (48% of its yearly total). Without those days, its 2023 CTR is 1.02% instead of 0.62%.
-- The results show patterns, not proof of cause.
 
 ---
 
@@ -121,8 +120,12 @@ https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457
 ## 🗂️ Project Structure
 
 ```
-
-
+Analyzing-Multi-Channel-Ad-Performance/
+├── README.md
+├── Data Cleaning_Analyzing Multi-Channel Ad Performance.ipynb   # Data cleaning in Python
+├── Conjura_MMM_Data_Cleaned.csv                                 # Clean data, 730 rows
+├── cleaning_log.csv                                             # Data issues and actions
+└── conjura_mmm_data_dictionary.xlsx                             # Meaning of each column
 ```
 
 ---
