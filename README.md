@@ -40,6 +40,9 @@ We only use the US rows and leave out the "All Territories" rows, because they a
 
 ## 🖼️ Preview
 
+Dashboard Design Before Inputting the Data: 
+
+<img width="856" height="656" alt="image" src="https://github.com/user-attachments/assets/a13db140-77d4-4513-8f4c-a222226c19a4" />
 
 
 
