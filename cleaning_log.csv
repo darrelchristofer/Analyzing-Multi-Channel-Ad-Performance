@@ -1,0 +1,16 @@
+issue,affected,action
+Column names and date format,50 columns,"Lowercase names, datetime type"
+Duplicate rows and missing dates,0,No action needed
+Overlapping territories,84032,Use one country only
+Mixed currencies,14 currencies,Use USD only
+Same sales under different brand IDs,9727,Avoid the affected brands
+Missing brand categories,8110,"Label as ""Unknown"""
+Platform labels without spend,3 brands,"Use the spend columns, not the label"
+More clicks than impressions,14,Avoid the affected rows
+Clicks without spend,939,"Keep, the effect is very small"
+Spend without impressions,134,Avoid the affected rows
+Missing ad channel values,1754,"Keep empty, count as 0 in totals only"
+Missing non-paid traffic,91,"Keep empty, add is_nonpaid_tracked"
+Almost empty column,branded_search_clicks,Drop
+Extreme spend values,9,"Keep, add is_spend_outlier"
+Number types,40 columns,"Integers for counts, 2 decimals for money"
