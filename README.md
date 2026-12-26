@@ -7,7 +7,14 @@ https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457
 ---
 ## 📌 Business Overview
 
-A US food & drink e-commerce brand advertises on Google, Meta and TikTok every day, but each channel comes with a different cost and brings a different amount of traffic. Without comparing them side by side, it is hard to know where the marketing budget works best and where it is getting too expensive. The point of this project is to find out how ad spend, traffic and sales have trended from 2022 to 2023, which channels are becoming more expensive, and whether spending more on a channel also raises its cost per click. We will use the results to suggest which budget shifts are worth testing, so that the marketing team can use Data-Driven Decision-Making when planning the next budget.
+## 📌 Business Overview
+A US food & drink e-commerce brand spent $7.3 million on Google, Meta and TikTok ads in 2022 and 2023. We compare the two years to answer three questions:
+
+1. Did sales grow because the ads got better?
+2. Which channels are getting more expensive?
+3. When does the ad budget bring the least in return?
+
+The goal is to help the marketing team decide which budget changes to test first.
 
 ---
 
@@ -59,12 +66,55 @@ https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457
 
 ### Key Insights
 
--
+**From the data**
+1. **Most raw rows are combined totals.** 63% of the rows (84,032 of 132,759) are "All Territories" rows, so adding them to country rows would count sales twice.
+2. **Some sales are repeated.** 9,727 rows carry the same sales data under different brand IDs. The brand we chose is not affected.
+3. **Purchases are not split by channel.** We can compare the cost of clicks per channel, but not the sales each channel brings.
+4. **Tracking is not always complete.** Non-paid clicks are missing on 91 days in 2022, so we compare the conversion rate from April to December only.
+
+**Overall performance, 2023 vs 2022**
+
+5. **Sales grew mainly because of price.** Net sales grew 29%, but purchases grew only 2.5%. The average price per item rose 20%.
+6. **New customers cost more.** Cost per Acquisition (CPA) rose 22% to $51.90, while purchases from new customers grew only 0.5%.
+7. **A higher ROAS does not prove better ads.** Return on Ad Spend (ROAS) rose from 2.70x to 2.85x, but higher prices explain much of the sales growth.
+8. **Ads were shown more but clicked less often.** Impressions grew 49% and clicks 11%, so the Click-Through Rate (CTR) fell from 1.64% to 1.22%.
+9. **Fewer clicks became purchases.** The Conversion Rate (CVR) fell from 1.49% to 1.14% (April to December).
+
+**By channel**
+
+10. **TikTok became the most expensive of the five main channels.** Spend grew 19%, but clicks fell 38% and the Cost per Click (CPC) rose 90% to $1.50.
+11. **Performance Max grew the fastest.** Its share of spend rose from 11% to 21%. It has the cheapest clicks of the five ($0.57), but its CPC rose 36%.
+12. **Instagram clicks became cheaper.** Clicks grew 91% with 28% more spend, and CPC fell 33% to $1.04.
+
+**By time**
+
+13. **Sales depend more on the year-end.** November and December made up 36% of sales in 2023, up from 27% in 2022.
+14. **November 2023 was the costliest month.** CPA reached $66.96, the highest of all 24 months, then fell to $39.75 in December.
+15. **Higher spend came with more expensive clicks.** The 12 highest-spend months averaged $0.74 per click, compared with $0.54 in the other 12. The pattern remains without November and December.
+
+---
+
+## ⚠️ Limitations
+- Net sales include buyers who did not come from ads.
+- Product costs are not in the data, so we cannot calculate profit.
+- Performance Max started on 10 February 2022 and Instagram on 17 May 2022, so their 2022 totals do not cover a full year.
+- Instagram impressions jumped from 16 to 31 March 2023 (48% of its yearly total). Without those days, its 2023 CTR is 1.02% instead of 0.62%.
+- The results show patterns, not proof of cause.
 
 ---
 
 ### Recommendations
 
+| # | What to do | Why | How to check the result |
+|---|---|---|---|
+| 1 | **Track purchases by channel** before moving large budgets | Purchases are only recorded as one total | CPA and ROAS for each channel |
+| 2 | **Set a maximum CPA**, starting from the 2022 average of $42.65 | CPA rose to $51.90 with almost no extra new customers | Monthly CPA stays below the limit |
+| 3 | **Do not add TikTok budget yet.** Pause it in some regions and compare sales | Spend rose 19%, but clicks fell 38% | Sales in regions with and without TikTok ads |
+| 4 | **Raise Performance Max in small steps only** | Cheapest clicks, but CPC rose 36% as spend grew | CPC and total purchases after each step |
+| 5 | **Test a small budget increase on Instagram** | Clicks grew 91% while CPC fell 33% | CPC stays near $1.04 as spend grows |
+| 6 | **Review the product and checkout pages** | CVR fell from 1.49% to 1.14% | Monthly CVR |
+| 7 | **Compare the November and December ads** before the next year-end | CPA was $66.96 in November and $39.75 in December | November CPA next year |
+| 8 | **Report price and number of purchases next to ROAS** | Higher prices can make ads look better than they are | A monthly report with all three numbers |
 
 ---
 
