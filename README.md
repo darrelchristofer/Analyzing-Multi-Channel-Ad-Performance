@@ -120,7 +120,7 @@ https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457
 ## 🗂️ Project Structure
 
 ```
-Analyzing-Multi-Channel-Ad-Performance/
+Analyzing Multi-Channel Ad Performance/
 ├── README.md
 ├── Data Cleaning_Analyzing Multi-Channel Ad Performance.ipynb   # Data cleaning in Python
 ├── Conjura_MMM_Data_Cleaned.csv                                 # Clean data, 730 rows
