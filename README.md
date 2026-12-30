@@ -1,5 +1,10 @@
 # Analyzing Multi-Channel Ad Performance
-An end-to-end digital marketing analytics project analyzing Google, Meta,and TikTok ads data from a US food &amp; drink e-commerce brand (2022-2023)
+
+An end-to-end digital marketing analytics portfolio project analyzing Google, Meta, and TikTok ads data from a US food & drink e-commerce brand (2022 – 2023).
+
+**Tools Used:** Python (pandas, NumPy), Google Sheets
+
+**Methods / Metrics:** Data Cleaning, Data Validation, Year-over-Year Analysis, Channel Performance Analysis, Dashboarding, ROAS, CPA, CPC, CTR, CVR
 
 Sheets link: 
 https://docs.google.com/spreadsheets/d/1rk7k-zrb_hQEslnavdnWH2SnVtkT_UytdK4_1457GIU/edit?usp=sharing
